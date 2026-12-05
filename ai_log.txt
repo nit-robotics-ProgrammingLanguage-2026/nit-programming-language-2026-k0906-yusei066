@@ -1,2 +1,2 @@
 AI使用: あり
-検証方法: xyzabc と aabc と aaabc と aaaabc を自分で入力して、期待どおりの表示になることを確認した。
+検証方法: xyzabc と aabc と aaaabc と aaaaaabc を自分で入力して、期待どおりの表示になることを確認した。
